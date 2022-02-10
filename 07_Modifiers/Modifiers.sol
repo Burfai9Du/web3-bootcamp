@@ -2,7 +2,7 @@
 //@notice it's advanced version of previous parts example
 pragma solidity ^0.8.0;
 
-contract StructEnum {
+contract Modifier {
 
     enum Status {
         Taken,
